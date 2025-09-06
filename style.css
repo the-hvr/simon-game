@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Comfortaa", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body {
+   text-align: center;
+   color: #E0E0E0;
+   background-image: url(image/edited.jpg);
+   background-size: cover;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin: 15px;
+    color: #fff;
+}
+
+h4 {
+    font-size: 1rem;
+}
+
+/* buttons container */
+.container {
+    width: 450px;
+    height: 450px;
+    margin: 4rem auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 0.2rem;
+    flex-wrap: wrap;
+}
+
+
+/* simon buttons */
+.btn {
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.red {
+    background-color: #F25022;
+    box-shadow: -5px 5px 2px rgba(242, 80, 34, 0.7);
+}
+
+.green {
+    background-color: #7FBA00;
+    box-shadow: -5px 5px 2px rgba(127, 186, 0, 0.7);
+}
+
+.blue {
+    background-color: #00A4EF;
+    box-shadow: -5px 5px 2px rgba(0, 164, 239, 0.7);
+}
+
+.yellow {
+    background-color: #FFB900;
+    box-shadow: -5px 5px 2px rgba(255, 185, 0, 0.7);
+}
+
+/*flashUp function for app.js*/
+.flash {
+  transform: scale(0.95);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.9);
+}
+
+
+/* game level  */
+.level {
+  margin-top: -4rem;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.notice {
+  margin-top: 0.5rem;
+  font-size: 0.8  rem;
+}
+
+.gameover {
+  color: rgb(255, 123, 0);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+/* sidebar program */
+.toggleSidebar {
+  color: grey;
+  cursor: pointer;
+  border: none;
+  padding: 10px 15px;
+  background: #fff; 
+  position: fixed;
+  top: 10rem;
+  left: 0;
+}
+
+/* sidebar containing rules */
+#sidebar {
+  position: fixed;
+  left: -300px;         /* hidden by default */
+  top: 10rem;
+  width: 300px;
+  height: 60%;
+  color: #111;
+  background: #fff;
+  border-radius: 5px;
+  padding: 20px;
+  transition: left 0.3s ease;
+  overflow-y: auto;
+  text-align: left;
+}
+
+#sidebar h2 {
+  margin-top: 0;
+  border-bottom: 1px solid gray;
+  padding-bottom: 10px;
+}
+
+.x {
+  position: absolute;
+  top: 1rem ;
+  left: 250px;
+  font-size: 1rem;
+}
+
+li {
+    margin-top: 10px;
+}
+
+
+/* footer message */
+.footer {
+  color: #E0E0E0;
+  background-color: rgba(0,0,0,0.3);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/*mobile responsiveness*/
+@media (max-width: 550px) {
+  .btn {
+    width: 120px;
+    height: 120px;
+    margin: 5px;
+  }
+
+  .container {
+    width: 300px;
+    height: 300px;
+    margin: 6rem auto;
+    gap: 0.2rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 35px 10px 10px;
+    color: #fff;
+    text-align: center;
+  }
+
+  .level {
+    font-size: 1.8rem;
+    color: #fff;
+  }
+
+  .notice {
+    font-size: 0.8rem;
+  }
+
+  .toggleSidebar {
+    padding: 6px 8px;
+  }
+
+  #sidebar {
+    width: 300px;
+    height: 40%;
+    font-size: 14px;
+    padding: 15px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-size: 11px;
+    padding: 10px;
+    gap: 6px;
+  }
+}
+
+
+
